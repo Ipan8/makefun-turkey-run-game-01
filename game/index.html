@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Turkey Run — Escape Thanksgiving!</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>&#129411; Turkey Run &mdash; Escape Thanksgiving!</h1>
+  <p>The farmer wants you for dinner. Run, jump, dodge &mdash; and don&rsquo;t get caught.</p>
+</header>
+<main>
+  <div id="stage">
+    <canvas id="game" width="960" height="540" aria-label="Turkey Run game canvas"></canvas>
+  </div>
+  <div class="controls">
+    <button id="btn-start" type="button">Start / Restart</button>
+    <button id="btn-jump" type="button">Jump (Space)</button>
+    <button id="btn-duck" type="button">Duck (Down)</button>
+    <button id="btn-pause" type="button">Pause (P)</button>
+    <button id="btn-mute" type="button">Sound: On (M)</button>
+  </div>
+  <p class="help">
+    <kbd>Space</kbd>/<kbd>&uarr;</kbd>/<kbd>W</kbd> jump (press twice for a double jump) &middot;
+    <kbd>&darr;</kbd>/<kbd>S</kbd> duck under low branches &middot;
+    <kbd>P</kbd> pause &middot; <kbd>R</kbd> restart &middot; <kbd>M</kbd> mute.<br>
+    Grab corn for points (golden corn is worth more) and the rare maple leaf for a shield.
+    Dodge fences, hay bales, pumpkins, the oven and the carving knife.
+    Survive <b>2000&nbsp;m</b> to reach the forest and escape &mdash; or the farmer catches you.
+    Tap the game to jump on touch screens.
+  </p>
+</main>
+<footer>Turkey Run &mdash; an original game built for make.fun &middot; art, code and sounds made for this entry</footer>
+<script src="game.js"></script>
+</body>
+</html>
